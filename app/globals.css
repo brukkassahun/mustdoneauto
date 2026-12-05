@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0a0a;
+  --card: #141414;
+  --border: #262626;
+  --accent: #DC2626;
+  --gold: #F59E0B;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #DC2626 #141414;
+}
+
+body {
+  background: var(--bg);
+  color: #fafafa;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0a0a0a; }
+::-webkit-scrollbar-thumb { background: #DC2626; border-radius: 4px; }
+
+.hero-gradient {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a0505 50%, #0a0a0a 100%);
+}
+
+.card-hover {
+  transition: all 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  border-color: #DC2626;
+  box-shadow: 0 10px 30px rgba(220,38,38,0.15);
+}
+
+.glass {
+  background: rgba(20,20,20,0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #DC2626, #F59E0B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.btn-accent {
+  background: linear-gradient(135deg, #DC2626, #B91C1C);
+  transition: all 0.3s ease;
+}
+.btn-accent:hover {
+  background: linear-gradient(135deg, #EF4444, #DC2626);
+  box-shadow: 0 4px 20px rgba(220,38,38,0.4);
+}
+
+.section-pad { padding: 5rem 1.5rem; }
+@media (min-width: 768px) { .section-pad { padding: 6rem 2rem; } }
+
+.container-max { max-width: 1280px; margin: 0 auto; }
