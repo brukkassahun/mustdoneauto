@@ -29,17 +29,17 @@ export default function HomePage() {
       {/* HERO SECTION */}
       {/* ============================================ */}
       <section className="relative hero-gradient overflow-hidden">
-        {/* Background car image */}
-        <div className="absolute inset-0 opacity-30">
+        {/* Background car image — Jetour T2 (Chinese brand SUV) */}
+        <div className="absolute inset-0 opacity-40">
           <Image
-            src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=1920&q=80"
-            alt="Car export"
+            src="/images/hero-t2.webp"
+            alt="Jetour T2 — Chinese SUV for export"
             fill
             className="object-cover"
             priority
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-r from-bg via-bg/80 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-bg via-bg/85 to-transparent" />
 
         <div className="container-max relative z-10 px-4 py-20 md:py-32">
           <div className="max-w-2xl">
