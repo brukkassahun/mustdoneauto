@@ -29,6 +29,7 @@ export const CONFIG = {
 
 export const NAV_LINKS = [
   { label: "Home", href: "/" },
+  { label: "Top Chinese Brands", href: "/top-chinese-cars" },
   { label: "Inventory", href: "/inventory" },
   { label: "How It Works", href: "/process" },
   { label: "Track Container", href: "/track" },
