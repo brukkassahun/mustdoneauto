@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { CONFIG } from "@/lib/config";
 import SectionHeading from "@/components/SectionHeading";
 
@@ -11,7 +12,7 @@ const TOP_BRANDS = [
     rank: 1,
     name: "Jetour",
     parent: "Chery Holding",
-    logo: "🚙",
+    logo: "/images/brands/jetour.png",
     popular_models: ["T2", "T1", "G700", "X70"],
     starting_price: "$14,200",
     best_for: "SUVs & Off-Road",
@@ -23,7 +24,7 @@ const TOP_BRANDS = [
     rank: 2,
     name: "Chery",
     parent: "Chery Automobile",
-    logo: "🏁",
+    logo: "/images/brands/chery.png",
     popular_models: ["Tiggo 7", "Tiggo 8", "Tiggo 4 Pro", "Arrizo 6"],
     starting_price: "$12,500",
     best_for: "Family SUVs",
@@ -35,7 +36,7 @@ const TOP_BRANDS = [
     rank: 3,
     name: "Geely",
     parent: "Zhejiang Geely",
-    logo: "⚡",
+    logo: "/images/brands/geely.png",
     popular_models: ["Coolray", "Tugella", "Emgrand", "Atlas"],
     starting_price: "$13,800",
     best_for: "Tech-Loaded SUVs",
@@ -47,7 +48,7 @@ const TOP_BRANDS = [
     rank: 4,
     name: "BYD",
     parent: "Build Your Dreams",
-    logo: "🔋",
+    logo: "/images/brands/byd.png",
     popular_models: ["Song Plus", "Yuan Plus (Atto 3)", "Seal", "Dolphin"],
     starting_price: "$18,500",
     best_for: "Electric & Hybrid",
@@ -59,7 +60,7 @@ const TOP_BRANDS = [
     rank: 5,
     name: "Haval",
     parent: "Great Wall Motors",
-    logo: "🛡️",
+    logo: "/images/brands/haval.png",
     popular_models: ["H6", "Jolion", "H2", "Dargo"],
     starting_price: "$15,300",
     best_for: "Mid-Size SUVs",
@@ -71,7 +72,7 @@ const TOP_BRANDS = [
     rank: 6,
     name: "MG",
     parent: "SAIC Motor",
-    logo: "八角",
+    logo: "/images/brands/mg.png",
     popular_models: ["MG ZS", "MG3", "MG5", "MG HS"],
     starting_price: "$11,900",
     best_for: "Budget-Friendly",
@@ -83,7 +84,7 @@ const TOP_BRANDS = [
     rank: 7,
     name: "Changan",
     parent: "Changan Automobile",
-    logo: "🚗",
+    logo: "/images/brands/changan.png",
     popular_models: ["CS35 Plus", "CS55", "CS75", "Eado"],
     starting_price: "$13,200",
     best_for: "Sedans & SUVs",
@@ -95,7 +96,7 @@ const TOP_BRANDS = [
     rank: 8,
     name: "BAIC",
     parent: "Beijing Auto",
-    logo: "🎯",
+    logo: "/images/brands/baic.png",
     popular_models: ["BJ40", "X3", "X5", "X7"],
     starting_price: "$14,800",
     best_for: "Off-Road & Luxury",
@@ -107,7 +108,7 @@ const TOP_BRANDS = [
     rank: 9,
     name: "Dongfeng",
     parent: "Dongfeng Motor",
-    logo: "🌪️",
+    logo: "/images/brands/dongfeng.png",
     popular_models: ["AX7", "SX5", "EX1", "Rich"],
     starting_price: "$12,000",
     best_for: "Commercial & Fleet",
@@ -119,7 +120,7 @@ const TOP_BRANDS = [
     rank: 10,
     name: "Maxus",
     parent: "SAIC Motor",
-    logo: "🚐",
+    logo: "/images/brands/maxus.png",
     popular_models: ["G50", "G20", "T60", "V90"],
     starting_price: "$16,500",
     best_for: "MPVs & Pickups",
@@ -167,16 +168,24 @@ export default function TopChineseCarsPage() {
                 <div className="flex flex-col md:flex-row">
                   {/* Rank + Logo */}
                   <div
-                    className="flex md:flex-col items-center justify-center gap-3 md:gap-2 p-6 md:w-40"
+                    className="flex md:flex-col items-center justify-center gap-3 md:gap-3 p-6 md:w-40"
                     style={{ backgroundColor: `${brand.color}08` }}
                   >
                     <div
-                      className="w-14 h-14 rounded-full flex items-center justify-center text-2xl font-black text-white shrink-0"
+                      className="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white shrink-0"
                       style={{ backgroundColor: brand.color }}
                     >
                       {brand.rank}
                     </div>
-                    <div className="text-4xl">{brand.logo}</div>
+                    <div className="w-24 h-20 flex items-center justify-center bg-white rounded-lg p-2 shrink-0">
+                      <Image
+                        src={brand.logo}
+                        alt={`${brand.name} logo`}
+                        width={96}
+                        height={72}
+                        className="object-contain max-w-full max-h-full"
+                      />
+                    </div>
                   </div>
 
                   {/* Content */}
