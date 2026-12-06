@@ -25,8 +25,8 @@ export default function Navbar() {
               MD
             </div>
             <div>
-              <div className="font-bold text-white text-lg leading-none">MustDone Auto</div>
-              <div className="text-[10px] text-gray-400 leading-none mt-0.5">China Car Export</div>
+              <div className="font-bold text-slate-900 text-lg leading-none">MustDone Auto</div>
+              <div className="text-[10px] text-slate-500 leading-none mt-0.5">China Car Export</div>
             </div>
           </Link>
 
@@ -36,7 +36,7 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="px-4 py-2 text-sm text-gray-300 hover:text-accent-light transition-colors rounded-lg hover:bg-white/5"
+                className="px-4 py-2 text-sm text-slate-600 hover:text-accent-light transition-colors rounded-lg hover:bg-slate-100"
               >
                 {link.label}
               </Link>
@@ -54,7 +54,7 @@ export default function Navbar() {
           {/* Mobile toggle */}
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="lg:hidden p-2 text-white"
+            className="lg:hidden p-2 text-slate-900"
             aria-label="Toggle menu"
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -76,7 +76,7 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="px-4 py-3 text-gray-300 hover:text-accent-light hover:bg-white/5 rounded-lg transition-colors"
+                  className="px-4 py-3 text-slate-600 hover:text-accent-light hover:bg-slate-100 rounded-lg transition-colors"
                 >
                   {link.label}
                 </Link>

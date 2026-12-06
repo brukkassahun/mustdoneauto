@@ -129,17 +129,17 @@ export default function TrackPage() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="e.g. MSCU1234567 or ORD-001"
-              className="flex-1 bg-card border border-border text-white rounded-xl px-5 py-3.5 text-sm focus:outline-none focus:border-accent transition-colors placeholder:text-gray-500"
+              className="flex-1 bg-card border border-border text-slate-900 rounded-xl px-5 py-3.5 text-sm focus:outline-none focus:border-accent transition-colors placeholder:text-slate-400"
             />
             <button
               type="submit"
               disabled={loading || !query.trim()}
-              className="btn-accent px-8 py-3.5 rounded-xl text-white font-bold disabled:opacity-50 disabled:cursor-not-allowed whitespace-nowrap"
+              className="text-white btn-accent px-8 py-3.5 rounded-xl text-white font-bold disabled:opacity-50 disabled:cursor-not-allowed whitespace-nowrap"
             >
               {loading ? "Searching…" : "Track →"}
             </button>
           </div>
-          <p className="text-xs text-gray-500 mt-3 text-center">
+          <p className="text-xs text-slate-400 mt-3 text-center">
             💡 Try a demo: <code className="text-gold-light">ORD-001</code> or{" "}
             <code className="text-gold-light">MSCU1234567</code>
           </p>
@@ -147,17 +147,17 @@ export default function TrackPage() {
 
         {/* Loading */}
         {loading && (
-          <div className="text-center text-gray-400 py-16">Searching shipments…</div>
+          <div className="text-center text-slate-500 py-16">Searching shipments…</div>
         )}
 
         {/* No results */}
         {!loading && searched && !order && (
           <div className="text-center py-16">
             <div className="text-5xl mb-4">📭</div>
-            <p className="text-gray-300 text-lg font-semibold">
+            <p className="text-slate-600 text-lg font-semibold">
               No shipment found for &ldquo;{query}&rdquo;
             </p>
-            <p className="text-gray-500 text-sm mt-2">
+            <p className="text-slate-400 text-sm mt-2">
               Double-check your container number or order ID and try again.
             </p>
           </div>
@@ -170,10 +170,10 @@ export default function TrackPage() {
             <div className="bg-card rounded-xl border border-border p-6 mb-8">
               <div className="flex items-center justify-between mb-4">
                 <div>
-                  <span className="text-xs text-gray-500 uppercase tracking-wider">
+                  <span className="text-xs text-slate-400 uppercase tracking-wider">
                     Order ID
                   </span>
-                  <div className="text-white font-bold text-lg">{order.id}</div>
+                  <div className="text-slate-900 font-bold text-lg">{order.id}</div>
                 </div>
                 <span className="px-3 py-1 rounded-full bg-accent/15 text-accent-light text-xs font-semibold uppercase">
                   {order.status.replace("_", " ")}
@@ -182,34 +182,34 @@ export default function TrackPage() {
 
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div>
-                  <span className="text-xs text-gray-500 uppercase tracking-wider block">
+                  <span className="text-xs text-slate-400 uppercase tracking-wider block">
                     Container No.
                   </span>
-                  <span className="text-white font-mono text-sm">
+                  <span className="text-slate-900 font-mono text-sm">
                     {order.container_number || "—"}
                   </span>
                 </div>
                 <div>
-                  <span className="text-xs text-gray-500 uppercase tracking-wider block">
+                  <span className="text-xs text-slate-400 uppercase tracking-wider block">
                     BL Number
                   </span>
-                  <span className="text-white font-mono text-sm">
+                  <span className="text-slate-900 font-mono text-sm">
                     {order.bl_number || "—"}
                   </span>
                 </div>
                 <div>
-                  <span className="text-xs text-gray-500 uppercase tracking-wider block">
+                  <span className="text-xs text-slate-400 uppercase tracking-wider block">
                     Shipping Line
                   </span>
-                  <span className="text-white text-sm">
+                  <span className="text-slate-900 text-sm">
                     {order.shipping_line || "—"}
                   </span>
                 </div>
                 <div>
-                  <span className="text-xs text-gray-500 uppercase tracking-wider block">
+                  <span className="text-xs text-slate-400 uppercase tracking-wider block">
                     ETA
                   </span>
-                  <span className="text-white text-sm">
+                  <span className="text-slate-900 text-sm">
                     {order.eta ? formatDate(order.eta) : "—"}
                   </span>
                 </div>
@@ -217,11 +217,11 @@ export default function TrackPage() {
 
               {car && (
                 <div className="mt-4 pt-4 border-t border-border flex items-center gap-3">
-                  <span className="text-gray-500 text-sm">Vehicle:</span>
-                  <span className="text-white font-semibold">
+                  <span className="text-slate-400 text-sm">Vehicle:</span>
+                  <span className="text-slate-900 font-semibold">
                     {car.year} {car.make} {car.model}
                   </span>
-                  <span className="text-gray-500 text-sm">→</span>
+                  <span className="text-slate-400 text-sm">→</span>
                   <span className="text-gold-light text-sm">
                     {order.client_country}
                   </span>
@@ -231,7 +231,7 @@ export default function TrackPage() {
 
             {/* Vertical timeline */}
             <div className="bg-card rounded-xl border border-border p-6 md:p-8">
-              <h3 className="text-white font-bold text-lg mb-6">
+              <h3 className="text-slate-900 font-bold text-lg mb-6">
                 Tracking History
               </h3>
               <div className="relative">
@@ -285,7 +285,7 @@ export default function TrackPage() {
                         <div className="flex flex-wrap items-center gap-2 mb-1">
                           <h4
                             className={`font-bold ${
-                              isCurrent ? "text-accent-light" : "text-white"
+                              isCurrent ? "text-accent-light" : "text-slate-900"
                             }`}
                           >
                             {stage.label}
@@ -296,11 +296,11 @@ export default function TrackPage() {
                             </span>
                           )}
                         </div>
-                        <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-gray-400">
+                        <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-500">
                           <span>📅 {isCurrent || isCompleted ? formatDate(date) : "Pending"}</span>
                           <span>📍 {meta.location}</span>
                         </div>
-                        <p className="text-sm text-gray-500 mt-1">
+                        <p className="text-sm text-slate-400 mt-1">
                           {meta.description}
                         </p>
                       </div>
@@ -316,7 +316,7 @@ export default function TrackPage() {
         {!loading && !searched && (
           <div className="text-center py-16">
             <div className="text-6xl mb-4">🚢</div>
-            <p className="text-gray-400 text-lg">
+            <p className="text-slate-500 text-lg">
               Enter your tracking number above to get started.
             </p>
           </div>

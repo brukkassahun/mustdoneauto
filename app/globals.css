@@ -3,30 +3,30 @@
 @tailwind utilities;
 
 :root {
-  --bg: #0a0a0a;
-  --card: #141414;
-  --border: #262626;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --border: #e2e8f0;
   --accent: #DC2626;
   --gold: #F59E0B;
 }
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: #DC2626 #141414;
+  scrollbar-color: #DC2626 #e2e8f0;
 }
 
 body {
   background: var(--bg);
-  color: #fafafa;
+  color: #1e293b;
   -webkit-font-smoothing: antialiased;
 }
 
 ::-webkit-scrollbar { width: 8px; }
-::-webkit-scrollbar-track { background: #0a0a0a; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
 ::-webkit-scrollbar-thumb { background: #DC2626; border-radius: 4px; }
 
 .hero-gradient {
-  background: linear-gradient(135deg, #0a0a0a 0%, #1a0505 50%, #0a0a0a 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #fef2f2 50%, #ffffff 100%);
 }
 
 .card-hover {
@@ -35,13 +35,13 @@ body {
 .card-hover:hover {
   transform: translateY(-4px);
   border-color: #DC2626;
-  box-shadow: 0 10px 30px rgba(220,38,38,0.15);
+  box-shadow: 0 10px 30px rgba(220,38,38,0.1);
 }
 
 .glass {
-  background: rgba(20,20,20,0.8);
+  background: rgba(255,255,255,0.85);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(255,255,255,0.05);
+  border-bottom: 1px solid #e2e8f0;
 }
 
 .text-gradient {
@@ -57,7 +57,7 @@ body {
 }
 .btn-accent:hover {
   background: linear-gradient(135deg, #EF4444, #DC2626);
-  box-shadow: 0 4px 20px rgba(220,38,38,0.4);
+  box-shadow: 0 4px 20px rgba(220,38,38,0.3);
 }
 
 .section-pad { padding: 5rem 1.5rem; }

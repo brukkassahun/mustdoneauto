@@ -30,7 +30,7 @@ function StatusBadge({ status }: { status: string }) {
   const color = STATUS_COLORS[status] || "bg-gray-600";
   return (
     <span
-      className={`px-2 py-0.5 rounded-full text-xs text-white ${color} whitespace-nowrap`}
+      className={`px-2 py-0.5 rounded-full text-xs text-slate-900 ${color} whitespace-nowrap`}
     >
       {status.replace(/_/g, " ")}
     </span>
@@ -70,17 +70,17 @@ export default function AdminPage() {
                 <div className="w-16 h-16 rounded-xl bg-gradient-to-br from-accent to-accent-dark flex items-center justify-center font-black text-white text-2xl mx-auto mb-4">
                   MD
                 </div>
-                <h1 className="text-2xl font-bold text-white mb-2">
+                <h1 className="text-2xl font-bold text-slate-900 mb-2">
                   Admin Login
                 </h1>
-                <p className="text-sm text-gray-400">
+                <p className="text-sm text-slate-500">
                   MustDone Auto dashboard — enter your password to continue.
                 </p>
               </div>
 
               <form onSubmit={handleLogin} className="space-y-4">
                 <div>
-                  <label className="block text-sm font-semibold text-gray-300 mb-2">
+                  <label className="block text-sm font-semibold text-slate-600 mb-2">
                     Password
                   </label>
                   <input
@@ -92,7 +92,7 @@ export default function AdminPage() {
                     }}
                     placeholder="Enter admin password"
                     autoFocus
-                    className="w-full bg-bg border border-border rounded-lg px-4 py-3 text-white placeholder:text-gray-500 focus:outline-none focus:border-accent transition-colors"
+                    className="w-full bg-bg border border-border rounded-lg px-4 py-3 text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-accent transition-colors"
                   />
                   {error && (
                     <p className="text-sm text-accent-light mt-2 flex items-center gap-1">
@@ -102,7 +102,7 @@ export default function AdminPage() {
                 </div>
                 <button
                   type="submit"
-                  className="w-full btn-accent px-6 py-3 rounded-lg text-white font-bold"
+                  className="w-full text-white btn-accent px-6 py-3 rounded-lg text-white font-bold"
                 >
                   Log In
                 </button>
@@ -111,7 +111,7 @@ export default function AdminPage() {
               <div className="mt-6 pt-6 border-t border-border text-center">
                 <Link
                   href="/"
-                  className="text-sm text-gray-400 hover:text-accent-light"
+                  className="text-sm text-slate-500 hover:text-accent-light"
                 >
                   ← Back to website
                 </Link>
@@ -137,7 +137,7 @@ export default function AdminPage() {
   const totalOrders = DEMO_ORDERS.length;
 
   const stats = [
-    { label: "Total Cars", value: totalCars, icon: "🚗", color: "text-white" },
+    { label: "Total Cars", value: totalCars, icon: "🚗", color: "text-slate-900" },
     {
       label: "Available",
       value: availableCars,
@@ -174,10 +174,10 @@ export default function AdminPage() {
                   MD
                 </div>
                 <div>
-                  <div className="font-bold text-white text-sm leading-none">
+                  <div className="font-bold text-slate-900 text-sm leading-none">
                     MustDone Auto
                   </div>
-                  <div className="text-[10px] text-gray-400 mt-0.5">
+                  <div className="text-[10px] text-slate-500 mt-0.5">
                     Admin Panel
                   </div>
                 </div>
@@ -188,7 +188,7 @@ export default function AdminPage() {
                   <Link
                     key={item.label}
                     href={item.href}
-                    className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors"
+                    className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm text-slate-600 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                   >
                     <span className="text-lg">{item.icon}</span>
                     <span>{item.label}</span>
@@ -199,7 +199,7 @@ export default function AdminPage() {
               <div className="mt-6 pt-6 border-t border-border">
                 <button
                   onClick={handleLogout}
-                  className="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm text-gray-400 hover:bg-accent/10 hover:text-accent-light transition-colors"
+                  className="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm text-slate-500 hover:bg-accent/10 hover:text-accent-light transition-colors"
                 >
                   <span className="text-lg">🚪</span>
                   <span>Log Out</span>
@@ -213,16 +213,16 @@ export default function AdminPage() {
             {/* Header row */}
             <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
               <div>
-                <h1 className="text-2xl md:text-3xl font-bold text-white">
+                <h1 className="text-2xl md:text-3xl font-bold text-slate-900">
                   Dashboard
                 </h1>
-                <p className="text-sm text-gray-400 mt-1">
+                <p className="text-sm text-slate-500 mt-1">
                   Overview of your inventory and orders.
                 </p>
               </div>
               <Link
                 href="/admin/add-car"
-                className="btn-accent px-5 py-2.5 rounded-lg text-white font-semibold text-sm inline-flex items-center gap-2 self-start"
+                className="text-white btn-accent px-5 py-2.5 rounded-lg text-white font-semibold text-sm inline-flex items-center gap-2 self-start"
               >
                 + Add New Car
               </Link>
@@ -241,7 +241,7 @@ export default function AdminPage() {
                   <div className={`text-2xl font-black ${stat.color}`}>
                     {stat.value}
                   </div>
-                  <div className="text-xs text-gray-400 mt-1">
+                  <div className="text-xs text-slate-500 mt-1">
                     {stat.label}
                   </div>
                 </div>
@@ -251,15 +251,15 @@ export default function AdminPage() {
             {/* Recent cars table */}
             <div className="bg-card rounded-2xl border border-border overflow-hidden">
               <div className="flex items-center justify-between p-5 border-b border-border">
-                <h2 className="font-bold text-white">Recent Cars</h2>
-                <span className="text-xs text-gray-500">
+                <h2 className="font-bold text-slate-900">Recent Cars</h2>
+                <span className="text-xs text-slate-400">
                   {DEMO_CARS.length} total
                 </span>
               </div>
               <div className="overflow-x-auto">
                 <table className="w-full text-sm">
                   <thead>
-                    <tr className="bg-bg/50 text-left text-gray-400">
+                    <tr className="bg-bg/50 text-left text-slate-500">
                       <th className="px-5 py-3 font-semibold">Vehicle</th>
                       <th className="px-5 py-3 font-semibold">Price</th>
                       <th className="px-5 py-3 font-semibold">Status</th>
@@ -275,14 +275,14 @@ export default function AdminPage() {
                         className="border-t border-border hover:bg-white/[0.02]"
                       >
                         <td className="px-5 py-4">
-                          <div className="font-semibold text-white">
+                          <div className="font-semibold text-slate-900">
                             {car.year} {car.make} {car.model}
                           </div>
-                          <div className="text-xs text-gray-500 mt-0.5">
+                          <div className="text-xs text-slate-400 mt-0.5">
                             {car.body_type} · {car.color} · {car.transmission}
                           </div>
                         </td>
-                        <td className="px-5 py-4 text-gray-300">
+                        <td className="px-5 py-4 text-slate-600">
                           ${car.price.toLocaleString()}
                         </td>
                         <td className="px-5 py-4">
@@ -292,13 +292,13 @@ export default function AdminPage() {
                           <div className="flex items-center justify-end gap-2">
                             <button
                               type="button"
-                              className="px-3 py-1 rounded-lg text-xs font-semibold text-gray-300 bg-bg border border-border hover:border-accent hover:text-white transition-colors"
+                              className="px-3 py-1 rounded-lg text-xs font-semibold text-slate-600 bg-bg border border-border hover:border-accent hover:text-slate-900 transition-colors"
                             >
                               Edit
                             </button>
                             <button
                               type="button"
-                              className="px-3 py-1 rounded-lg text-xs font-semibold text-gray-300 bg-bg border border-border hover:border-accent hover:text-accent-light transition-colors"
+                              className="px-3 py-1 rounded-lg text-xs font-semibold text-slate-600 bg-bg border border-border hover:border-accent hover:text-accent-light transition-colors"
                             >
                               Delete
                             </button>
@@ -314,15 +314,15 @@ export default function AdminPage() {
             {/* Recent orders table */}
             <div className="bg-card rounded-2xl border border-border overflow-hidden">
               <div className="flex items-center justify-between p-5 border-b border-border">
-                <h2 className="font-bold text-white">Recent Orders</h2>
-                <span className="text-xs text-gray-500">
+                <h2 className="font-bold text-slate-900">Recent Orders</h2>
+                <span className="text-xs text-slate-400">
                   {DEMO_ORDERS.length} total
                 </span>
               </div>
               <div className="overflow-x-auto">
                 <table className="w-full text-sm">
                   <thead>
-                    <tr className="bg-bg/50 text-left text-gray-400">
+                    <tr className="bg-bg/50 text-left text-slate-500">
                       <th className="px-5 py-3 font-semibold">Order ID</th>
                       <th className="px-5 py-3 font-semibold">Client</th>
                       <th className="px-5 py-3 font-semibold">Shipping Line</th>
@@ -341,26 +341,26 @@ export default function AdminPage() {
                           key={order.id}
                           className="border-t border-border hover:bg-white/[0.02]"
                         >
-                          <td className="px-5 py-4 font-semibold text-white">
+                          <td className="px-5 py-4 font-semibold text-slate-900">
                             {order.id}
                           </td>
                           <td className="px-5 py-4">
-                            <div className="text-gray-300">
+                            <div className="text-slate-600">
                               {order.client_name}
                             </div>
-                            <div className="text-xs text-gray-500 mt-0.5">
+                            <div className="text-xs text-slate-400 mt-0.5">
                               {car
                                 ? `${car.year} ${car.make} ${car.model}`
                                 : "—"}
                             </div>
                           </td>
-                          <td className="px-5 py-4 text-gray-300">
+                          <td className="px-5 py-4 text-slate-600">
                             {order.shipping_line || "—"}
                           </td>
-                          <td className="px-5 py-4 text-gray-300">
+                          <td className="px-5 py-4 text-slate-600">
                             {order.container_number || "—"}
                           </td>
-                          <td className="px-5 py-4 text-gray-300">
+                          <td className="px-5 py-4 text-slate-600">
                             {order.eta || "—"}
                           </td>
                           <td className="px-5 py-4">

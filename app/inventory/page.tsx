@@ -65,7 +65,7 @@ export default function InventoryPage() {
   const availableCount = cars.filter((c) => c.status === "available").length;
 
   const selectClass =
-    "bg-card border border-border text-white rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:border-accent transition-colors cursor-pointer min-w-[160px]";
+    "bg-card border border-border text-slate-900 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:border-accent transition-colors cursor-pointer min-w-[160px]";
 
   const clearFilters = () => {
     setMakeFilter("all");
@@ -89,7 +89,7 @@ export default function InventoryPage() {
         <div className="bg-card rounded-xl border border-border p-4 md:p-6 mb-8">
           <div className="flex flex-wrap items-end gap-4">
             <div className="flex flex-col gap-1.5">
-              <label className="text-xs font-semibold text-gray-400 uppercase tracking-wider">
+              <label className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
                 Make
               </label>
               <select
@@ -106,7 +106,7 @@ export default function InventoryPage() {
             </div>
 
             <div className="flex flex-col gap-1.5">
-              <label className="text-xs font-semibold text-gray-400 uppercase tracking-wider">
+              <label className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
                 Body Type
               </label>
               <select
@@ -123,7 +123,7 @@ export default function InventoryPage() {
             </div>
 
             <div className="flex flex-col gap-1.5">
-              <label className="text-xs font-semibold text-gray-400 uppercase tracking-wider">
+              <label className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
                 Price Range
               </label>
               <select
@@ -142,7 +142,7 @@ export default function InventoryPage() {
             {hasFilters && (
               <button
                 onClick={clearFilters}
-                className="text-sm text-gray-400 hover:text-accent-light transition-colors px-3 py-2.5"
+                className="text-sm text-slate-500 hover:text-accent-light transition-colors px-3 py-2.5"
               >
                 ✕ Clear Filters
               </button>
@@ -152,12 +152,12 @@ export default function InventoryPage() {
 
         {/* Count */}
         <div className="flex items-center justify-between mb-6">
-          <p className="text-gray-400 text-sm">
+          <p className="text-slate-500 text-sm">
             Showing{" "}
-            <span className="text-white font-semibold">{filtered.length}</span> of{" "}
+            <span className="text-slate-900 font-semibold">{filtered.length}</span> of{" "}
             {cars.length} vehicles
           </p>
-          {loading && <span className="text-xs text-gray-500">Loading…</span>}
+          {loading && <span className="text-xs text-slate-400">Loading…</span>}
         </div>
 
         {/* Grid */}
@@ -170,7 +170,7 @@ export default function InventoryPage() {
         ) : (
           <div className="text-center py-20">
             <div className="text-5xl mb-4">🔍</div>
-            <p className="text-gray-400 text-lg">No vehicles match your filters.</p>
+            <p className="text-slate-500 text-lg">No vehicles match your filters.</p>
             <button
               onClick={clearFilters}
               className="text-accent-light font-semibold mt-3 hover:underline"

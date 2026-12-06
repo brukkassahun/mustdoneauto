@@ -135,11 +135,11 @@ export default function ProcessPage() {
             <span className="inline-block px-4 py-1.5 rounded-full bg-accent/15 text-accent-light text-sm font-semibold mb-6">
               🚗 How It Works
             </span>
-            <h1 className="text-4xl md:text-6xl font-black text-white leading-tight mb-6">
+            <h1 className="text-4xl md:text-6xl font-black text-slate-900 leading-tight mb-6">
               How It Works — <br />
               <span className="text-gradient">From Order to Delivery</span>
             </h1>
-            <p className="text-lg text-gray-300 mb-8 max-w-2xl">
+            <p className="text-lg text-slate-600 mb-8 max-w-2xl">
               A clear, transparent, 7-step process that takes you from selecting
               your vehicle to receiving it at your local port. No middlemen, no
               hidden fees, no guesswork — just factory-direct cars delivered to
@@ -150,13 +150,13 @@ export default function ProcessPage() {
                 href={`https://wa.me/${CONFIG.whatsappRaw}?text=Hi%20MustDone%20Auto,%20I%20want%20to%20start%20the%20order%20process`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-accent px-8 py-4 rounded-xl text-white font-bold text-lg"
+                className="text-white btn-accent px-8 py-4 rounded-xl text-white font-bold text-lg"
               >
                 💬 Start on WhatsApp
               </a>
               <Link
                 href="/quote"
-                className="px-8 py-4 rounded-xl border border-border bg-card hover:border-accent transition-colors text-white font-bold text-lg"
+                className="px-8 py-4 rounded-xl border border-border bg-card hover:border-accent transition-colors text-slate-900 font-bold text-lg"
               >
                 Get a Free Quote
               </Link>
@@ -205,28 +205,28 @@ export default function ProcessPage() {
                         <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-accent to-accent-dark flex items-center justify-center text-3xl">
                           {step.icon}
                         </div>
-                        <span className="text-4xl font-black text-border">
+                        <span className="text-4xl font-black text-slate-200">
                           {step.num}
                         </span>
                       </div>
-                      <h3 className="text-xl font-bold text-white mb-2">
+                      <h3 className="text-xl font-bold text-slate-900 mb-2">
                         {step.title}
                       </h3>
-                      <p className="text-sm text-gray-400 leading-relaxed">
+                      <p className="text-sm text-slate-500 leading-relaxed">
                         {step.desc}
                       </p>
                     </div>
 
                     {/* Middle: detailed points */}
                     <div className="p-6 lg:p-8 lg:col-span-2">
-                      <p className="text-gray-300 mb-5 leading-relaxed">
+                      <p className="text-slate-600 mb-5 leading-relaxed">
                         {detail.summary}
                       </p>
                       <ul className="space-y-3 mb-5">
                         {detail.points.map((point, i) => (
                           <li
                             key={i}
-                            className="flex items-start gap-3 text-sm text-gray-300"
+                            className="flex items-start gap-3 text-sm text-slate-600"
                           >
                             <span className="text-accent-light mt-0.5 flex-shrink-0">
                               ✓
@@ -248,7 +248,7 @@ export default function ProcessPage() {
 
                       {/* Video explanation placeholder */}
                       <div className="mt-6">
-                        <p className="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-3">
+                        <p className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">
                           Step Video Explanation
                         </p>
                         <div className="aspect-video bg-card rounded-xl border border-border flex flex-col items-center justify-center gap-3">
@@ -261,7 +261,7 @@ export default function ProcessPage() {
                               <path d="M8 5v14l11-7z" />
                             </svg>
                           </div>
-                          <p className="text-sm text-gray-500">
+                          <p className="text-sm text-slate-400">
                             Video coming soon for this step
                           </p>
                         </div>
@@ -291,7 +291,7 @@ export default function ProcessPage() {
               <div className="relative z-10 flex flex-col items-center gap-4">
                 <div className="w-20 h-20 rounded-full btn-accent flex items-center justify-center animate-pulse-glow">
                   <svg
-                    className="w-10 h-10 text-white"
+                    className="w-10 h-10 text-slate-900"
                     fill="currentColor"
                     viewBox="0 0 24 24"
                   >
@@ -299,16 +299,16 @@ export default function ProcessPage() {
                   </svg>
                 </div>
                 <div className="text-center">
-                  <p className="text-white font-semibold text-lg">
+                  <p className="text-slate-900 font-semibold text-lg">
                     Full Process Video
                   </p>
-                  <p className="text-sm text-gray-400 mt-1">
+                  <p className="text-sm text-slate-500 mt-1">
                     Coming soon — from factory floor to your port
                   </p>
                 </div>
               </div>
             </div>
-            <p className="text-center text-sm text-gray-500 mt-4">
+            <p className="text-center text-sm text-slate-400 mt-4">
               Want a personal walkthrough? Message us on WhatsApp and we&apos;ll
               send you a recorded video of the process.
             </p>
@@ -339,7 +339,7 @@ export default function ProcessPage() {
                     className="w-full flex items-center justify-between gap-4 p-5 text-left hover:bg-white/[0.02] transition-colors"
                     aria-expanded={isOpen}
                   >
-                    <span className="font-semibold text-white">{faq.q}</span>
+                    <span className="font-semibold text-slate-900">{faq.q}</span>
                     <span
                       className={`text-accent-light text-xl flex-shrink-0 transition-transform ${
                         isOpen ? "rotate-45" : ""
@@ -350,7 +350,7 @@ export default function ProcessPage() {
                   </button>
                   {isOpen && (
                     <div className="px-5 pb-5 -mt-1">
-                      <p className="text-sm text-gray-400 leading-relaxed">
+                      <p className="text-sm text-slate-500 leading-relaxed">
                         {faq.a}
                       </p>
                     </div>
@@ -361,12 +361,12 @@ export default function ProcessPage() {
           </div>
 
           <div className="text-center mt-10">
-            <p className="text-gray-400 mb-4">Still have questions?</p>
+            <p className="text-slate-500 mb-4">Still have questions?</p>
             <a
               href={`https://wa.me/${CONFIG.whatsappRaw}?text=Hi%20MustDone%20Auto,%20I%20have%20a%20question%20about%20the%20order%20process`}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-accent px-8 py-3 rounded-xl text-white font-bold inline-block"
+              className="text-white btn-accent px-8 py-3 rounded-xl text-white font-bold inline-block"
             >
               💬 Ask Us on WhatsApp
             </a>
@@ -377,12 +377,12 @@ export default function ProcessPage() {
       {/* ============================================ */}
       {/* CTA SECTION */}
       {/* ============================================ */}
-      <section className="section-pad bg-gradient-to-br from-accent-dark/20 via-bg to-bg">
+      <section className="section-pad bg-gradient-to-br from-red-50 via-bg to-bg">
         <div className="container-max text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
             Ready to Get Started?
           </h2>
-          <p className="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">
+          <p className="text-slate-500 text-lg mb-8 max-w-2xl mx-auto">
             Send us a message or request a free quote. We respond within 24
             hours with everything you need to start your order.
           </p>
@@ -391,13 +391,13 @@ export default function ProcessPage() {
               href={`https://wa.me/${CONFIG.whatsappRaw}?text=Hi%20MustDone%20Auto,%20I%20would%20like%20to%20start%20an%20order`}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-accent px-8 py-4 rounded-xl text-white font-bold text-lg"
+              className="text-white btn-accent px-8 py-4 rounded-xl text-white font-bold text-lg"
             >
               💬 WhatsApp Us
             </a>
             <Link
               href="/quote"
-              className="px-8 py-4 rounded-xl border border-border bg-card hover:border-accent transition-colors text-white font-bold text-lg"
+              className="px-8 py-4 rounded-xl border border-border bg-card hover:border-accent transition-colors text-slate-900 font-bold text-lg"
             >
               📝 Request a Quote
             </Link>

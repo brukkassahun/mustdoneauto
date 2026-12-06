@@ -55,10 +55,10 @@ export default function ProcessTimeline() {
               <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-accent to-accent-dark flex items-center justify-center text-2xl">
                 {step.icon}
               </div>
-              <span className="text-3xl font-black text-border">{step.num}</span>
+              <span className="text-3xl font-black text-slate-200">{step.num}</span>
             </div>
-            <h3 className="font-bold text-white mb-2">{step.title}</h3>
-            <p className="text-sm text-gray-400 leading-relaxed">{step.desc}</p>
+            <h3 className="font-bold text-slate-900 mb-2">{step.title}</h3>
+            <p className="text-sm text-slate-500 leading-relaxed">{step.desc}</p>
           </div>
           {/* Connector arrow */}
           {idx < PROCESS_STEPS.length - 1 && (

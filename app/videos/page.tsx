@@ -61,11 +61,11 @@ export default function VideosPage() {
         />
 
         {loading ? (
-          <div className="text-center text-gray-400 py-16">Loading videos…</div>
+          <div className="text-center text-slate-500 py-16">Loading videos…</div>
         ) : videos.length === 0 ? (
           <div className="text-center py-16">
             <div className="text-5xl mb-4">🎬</div>
-            <p className="text-gray-400 text-lg">No loading videos yet.</p>
+            <p className="text-slate-500 text-lg">No loading videos yet.</p>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -86,25 +86,25 @@ export default function VideosPage() {
                   />
                   <div className="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition-colors flex items-center justify-center">
                     <div className="w-16 h-16 rounded-full bg-accent/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-                      <span className="text-2xl text-white ml-1">▶</span>
+                      <span className="text-2xl text-slate-900 ml-1">▶</span>
                     </div>
                   </div>
-                  <span className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-black/70 text-white text-xs font-semibold">
+                  <span className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-black/70 text-slate-900 text-xs font-semibold">
                     🎥 Loading
                   </span>
                 </div>
 
                 {/* Info */}
                 <div className="p-4">
-                  <h3 className="font-bold text-white text-lg mb-1 line-clamp-1">
+                  <h3 className="font-bold text-slate-900 text-lg mb-1 line-clamp-1">
                     {v.title}
                   </h3>
-                  <div className="flex items-center gap-2 text-sm text-gray-400 mb-2">
+                  <div className="flex items-center gap-2 text-sm text-slate-500 mb-2">
                     <span>🚗 {v.car_name}</span>
                   </div>
                   <div className="flex items-center justify-between text-sm">
                     <span className="text-gold-light">📍 {v.destination}</span>
-                    <span className="text-gray-500">
+                    <span className="text-slate-400">
                       {formatDate(v.created_at)}
                     </span>
                   </div>
@@ -158,10 +158,10 @@ export default function VideosPage() {
                     <div className="w-20 h-20 rounded-full bg-accent/20 flex items-center justify-center mb-4 mx-auto">
                       <span className="text-4xl text-accent-light">▶</span>
                     </div>
-                    <p className="text-white font-semibold text-lg">
+                    <p className="text-slate-900 font-semibold text-lg">
                       Video processing
                     </p>
-                    <p className="text-gray-400 text-sm mt-1 max-w-md">
+                    <p className="text-slate-500 text-sm mt-1 max-w-md">
                       This loading video is being processed and will be available
                       soon.
                     </p>
@@ -172,14 +172,14 @@ export default function VideosPage() {
 
             {/* Video details */}
             <div className="p-5">
-              <h3 className="font-bold text-white text-xl mb-2">{active.title}</h3>
-              <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-gray-400 mb-3">
+              <h3 className="font-bold text-slate-900 text-xl mb-2">{active.title}</h3>
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-500 mb-3">
                 <span>🚗 {active.car_name}</span>
                 <span>📍 {active.destination}</span>
                 <span>📅 {formatDate(active.created_at)}</span>
               </div>
               {active.description && (
-                <p className="text-gray-300 text-sm leading-relaxed">
+                <p className="text-slate-600 text-sm leading-relaxed">
                   {active.description}
                 </p>
               )}

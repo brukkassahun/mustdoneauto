@@ -79,7 +79,7 @@ export default function CarDetailPage() {
   if (loading || !car) {
     return (
       <div className="section-pad bg-bg">
-        <div className="container-max text-center text-gray-400 py-32">
+        <div className="container-max text-center text-slate-500 py-32">
           <div className="text-4xl mb-4 animate-pulse">🚗</div>
           Loading vehicle details…
         </div>
@@ -109,7 +109,7 @@ export default function CarDetailPage() {
       {/* BREADCRUMB */}
       {/* ============================================ */}
       <div className="border-b border-border bg-card">
-        <div className="container-max px-4 py-3 flex items-center gap-2 text-sm text-gray-400">
+        <div className="container-max px-4 py-3 flex items-center gap-2 text-sm text-slate-500">
           <Link href="/" className="hover:text-accent-light transition-colors">
             Home
           </Link>
@@ -118,7 +118,7 @@ export default function CarDetailPage() {
             Inventory
           </Link>
           <span>/</span>
-          <span className="text-white">{carName}</span>
+          <span className="text-slate-900">{carName}</span>
         </div>
       </div>
 
@@ -171,10 +171,10 @@ export default function CarDetailPage() {
                 <span className="inline-block px-3 py-1 rounded-full bg-accent/10 text-accent-light text-xs font-semibold uppercase tracking-wider">
                   {car.status.replace("_", " ")}
                 </span>
-                <span className="text-sm text-gray-500">{car.body_type}</span>
+                <span className="text-sm text-slate-400">{car.body_type}</span>
               </div>
 
-              <h1 className="text-3xl md:text-4xl font-black text-white leading-tight mb-2">
+              <h1 className="text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
                 {carName}
               </h1>
 
@@ -182,7 +182,7 @@ export default function CarDetailPage() {
                 <span className="text-4xl md:text-5xl font-black text-accent-light">
                   ${car.price.toLocaleString()}
                 </span>
-                <span className="text-lg text-gray-400 font-semibold">
+                <span className="text-lg text-slate-500 font-semibold">
                   {car.currency}
                 </span>
               </div>
@@ -199,10 +199,10 @@ export default function CarDetailPage() {
                     key={s.label}
                     className="bg-card rounded-lg border border-border px-4 py-3"
                   >
-                    <div className="text-xs text-gray-500 uppercase tracking-wider">
+                    <div className="text-xs text-slate-400 uppercase tracking-wider">
                       {s.label}
                     </div>
-                    <div className="text-white font-semibold mt-0.5">
+                    <div className="text-slate-900 font-semibold mt-0.5">
                       {s.value}
                     </div>
                   </div>
@@ -213,7 +213,7 @@ export default function CarDetailPage() {
               <div className="flex flex-col sm:flex-row gap-3 mb-6">
                 <button
                   onClick={handleShare}
-                  className="flex-1 px-6 py-3.5 rounded-xl border border-border bg-card hover:border-accent transition-colors text-white font-bold text-center"
+                  className="flex-1 px-6 py-3.5 rounded-xl border border-border bg-card hover:border-accent transition-colors text-slate-900 font-bold text-center"
                 >
                   🔗 Share This Car
                 </button>
@@ -229,8 +229,8 @@ export default function CarDetailPage() {
 
               {/* VIN */}
               <div className="bg-card rounded-lg border border-border px-4 py-3 text-sm">
-                <span className="text-gray-500">VIN: </span>
-                <span className="text-white font-mono">{car.vin}</span>
+                <span className="text-slate-400">VIN: </span>
+                <span className="text-slate-900 font-mono">{car.vin}</span>
               </div>
             </div>
           </div>
@@ -245,7 +245,7 @@ export default function CarDetailPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Specifications */}
             <div>
-              <h2 className="text-2xl font-bold text-white mb-6">
+              <h2 className="text-2xl font-bold text-slate-900 mb-6">
                 Full Specifications
               </h2>
               <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-6">
@@ -254,8 +254,8 @@ export default function CarDetailPage() {
                     key={s.label}
                     className="flex justify-between py-3 border-b border-border"
                   >
-                    <dt className="text-gray-400">{s.label}</dt>
-                    <dd className="text-white font-semibold text-right">
+                    <dt className="text-slate-500">{s.label}</dt>
+                    <dd className="text-slate-900 font-semibold text-right">
                       {s.value}
                     </dd>
                   </div>
@@ -265,7 +265,7 @@ export default function CarDetailPage() {
 
             {/* Features */}
             <div>
-              <h2 className="text-2xl font-bold text-white mb-6">Features &amp; Options</h2>
+              <h2 className="text-2xl font-bold text-slate-900 mb-6">Features &amp; Options</h2>
               {car.features && car.features.length > 0 ? (
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {car.features.map((f) => (
@@ -281,7 +281,7 @@ export default function CarDetailPage() {
                   ))}
                 </ul>
               ) : (
-                <p className="text-gray-500">No additional features listed.</p>
+                <p className="text-slate-400">No additional features listed.</p>
               )}
             </div>
           </div>
@@ -289,10 +289,10 @@ export default function CarDetailPage() {
           {/* Description */}
           {car.description && (
             <div className="mt-12">
-              <h2 className="text-2xl font-bold text-white mb-4">
+              <h2 className="text-2xl font-bold text-slate-900 mb-4">
                 About This Vehicle
               </h2>
-              <p className="text-gray-300 leading-relaxed text-lg max-w-3xl">
+              <p className="text-slate-600 leading-relaxed text-lg max-w-3xl">
                 {car.description}
               </p>
             </div>
@@ -322,10 +322,10 @@ export default function CarDetailPage() {
                 <div className="w-20 h-20 rounded-full bg-accent/15 flex items-center justify-center mb-4">
                   <span className="text-4xl text-accent-light">▶</span>
                 </div>
-                <p className="text-white font-semibold text-lg">
+                <p className="text-slate-900 font-semibold text-lg">
                   Video walkthrough coming soon
                 </p>
-                <p className="text-gray-500 text-sm mt-1">
+                <p className="text-slate-400 text-sm mt-1">
                   Request a live video of this vehicle via WhatsApp
                 </p>
               </div>
@@ -374,7 +374,7 @@ export default function CarDetailPage() {
       {toast && (
         <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 animate-slide-up">
           <div className="bg-card border border-accent rounded-xl px-6 py-3.5 shadow-2xl flex items-center gap-3">
-            <span className="text-white font-semibold">{toast}</span>
+            <span className="text-slate-900 font-semibold">{toast}</span>
           </div>
         </div>
       )}

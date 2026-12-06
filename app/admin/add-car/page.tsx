@@ -57,14 +57,14 @@ export default function AddCarPage() {
     <div className="section-pad">
       <div className="container-max max-w-3xl">
         {/* Breadcrumb */}
-        <div className="flex items-center gap-2 text-sm text-gray-400 mb-6">
+        <div className="flex items-center gap-2 text-sm text-slate-500 mb-6">
           <Link href="/admin" className="hover:text-accent-light">Admin</Link>
           <span>/</span>
-          <span className="text-white">Add Car</span>
+          <span className="text-slate-900">Add Car</span>
         </div>
 
-        <h1 className="text-3xl font-bold text-white mb-2">Add New Vehicle</h1>
-        <p className="text-gray-400 mb-8">Fill in the details below to add a new car to the inventory.</p>
+        <h1 className="text-3xl font-bold text-slate-900 mb-2">Add New Vehicle</h1>
+        <p className="text-slate-500 mb-8">Fill in the details below to add a new car to the inventory.</p>
 
         {saved && (
           <div className="bg-green-600/20 border border-green-600 rounded-lg p-4 mb-6 text-green-400">
@@ -75,32 +75,32 @@ export default function AddCarPage() {
         <form onSubmit={handleSubmit} className="space-y-6">
           {/* Basic Info */}
           <div className="bg-card rounded-xl border border-border p-6">
-            <h2 className="text-lg font-bold text-white mb-4">Basic Information</h2>
+            <h2 className="text-lg font-bold text-slate-900 mb-4">Basic Information</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Make *</label>
+                <label className="block text-sm text-slate-500 mb-1">Make *</label>
                 <input name="make" value={form.make} onChange={handleChange} required
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none" placeholder="e.g. Jetour" />
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none" placeholder="e.g. Jetour" />
               </div>
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Model *</label>
+                <label className="block text-sm text-slate-500 mb-1">Model *</label>
                 <input name="model" value={form.model} onChange={handleChange} required
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none" placeholder="e.g. T2" />
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none" placeholder="e.g. T2" />
               </div>
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Year *</label>
+                <label className="block text-sm text-slate-500 mb-1">Year *</label>
                 <input name="year" type="number" value={form.year} onChange={handleChange} required
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none" placeholder="2024" />
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none" placeholder="2024" />
               </div>
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Price (USD) *</label>
+                <label className="block text-sm text-slate-500 mb-1">Price (USD) *</label>
                 <input name="price" type="number" value={form.price} onChange={handleChange} required
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none" placeholder="18500" />
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none" placeholder="18500" />
               </div>
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Status</label>
+                <label className="block text-sm text-slate-500 mb-1">Status</label>
                 <select name="status" value={form.status} onChange={handleChange}
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none">
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none">
                   <option value="available">Available</option>
                   <option value="reserved">Reserved</option>
                   <option value="in_transit">In Transit</option>
@@ -108,30 +108,30 @@ export default function AddCarPage() {
                 </select>
               </div>
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Mileage (km)</label>
+                <label className="block text-sm text-slate-500 mb-1">Mileage (km)</label>
                 <input name="mileage" type="number" value={form.mileage} onChange={handleChange}
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none" placeholder="0" />
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none" placeholder="0" />
               </div>
             </div>
           </div>
 
           {/* Specifications */}
           <div className="bg-card rounded-xl border border-border p-6">
-            <h2 className="text-lg font-bold text-white mb-4">Specifications</h2>
+            <h2 className="text-lg font-bold text-slate-900 mb-4">Specifications</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Transmission</label>
+                <label className="block text-sm text-slate-500 mb-1">Transmission</label>
                 <select name="transmission" value={form.transmission} onChange={handleChange}
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none">
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none">
                   <option>Automatic</option>
                   <option>Manual</option>
                   <option>CVT</option>
                 </select>
               </div>
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Fuel Type</label>
+                <label className="block text-sm text-slate-500 mb-1">Fuel Type</label>
                 <select name="fuel_type" value={form.fuel_type} onChange={handleChange}
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none">
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none">
                   <option>Petrol</option>
                   <option>Diesel</option>
                   <option>Hybrid</option>
@@ -139,14 +139,14 @@ export default function AddCarPage() {
                 </select>
               </div>
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Color</label>
+                <label className="block text-sm text-slate-500 mb-1">Color</label>
                 <input name="color" value={form.color} onChange={handleChange}
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none" placeholder="White" />
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none" placeholder="White" />
               </div>
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Body Type</label>
+                <label className="block text-sm text-slate-500 mb-1">Body Type</label>
                 <select name="body_type" value={form.body_type} onChange={handleChange}
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none">
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none">
                   <option>SUV</option>
                   <option>Sedan</option>
                   <option>Pickup</option>
@@ -155,26 +155,26 @@ export default function AddCarPage() {
                 </select>
               </div>
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Engine Size</label>
+                <label className="block text-sm text-slate-500 mb-1">Engine Size</label>
                 <input name="engine_size" value={form.engine_size} onChange={handleChange}
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none" placeholder="1.5T" />
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none" placeholder="1.5T" />
               </div>
               <div>
-                <label className="block text-sm text-gray-400 mb-1">VIN</label>
+                <label className="block text-sm text-slate-500 mb-1">VIN</label>
                 <input name="vin" value={form.vin} onChange={handleChange}
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none" placeholder="LJT12345678901234" />
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none" placeholder="LJT12345678901234" />
               </div>
             </div>
           </div>
 
           {/* Images */}
           <div className="bg-card rounded-xl border border-border p-6">
-            <h2 className="text-lg font-bold text-white mb-4">Image URLs</h2>
-            <p className="text-sm text-gray-500 mb-4">Paste image URLs. The first image will be used as the thumbnail.</p>
+            <h2 className="text-lg font-bold text-slate-900 mb-4">Image URLs</h2>
+            <p className="text-sm text-slate-400 mb-4">Paste image URLs. The first image will be used as the thumbnail.</p>
             {images.map((url, idx) => (
               <div key={idx} className="flex gap-2 mb-2">
                 <input value={url} onChange={(e) => updateImage(idx, e.target.value)}
-                  className="flex-1 bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none"
+                  className="flex-1 bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none"
                   placeholder="https://example.com/car-image.jpg" />
                 <button type="button" onClick={() => removeImage(idx)}
                   className="px-3 py-2 bg-accent/20 text-accent-light rounded-lg hover:bg-accent/30">✕</button>
@@ -186,11 +186,11 @@ export default function AddCarPage() {
 
           {/* Features */}
           <div className="bg-card rounded-xl border border-border p-6">
-            <h2 className="text-lg font-bold text-white mb-4">Features</h2>
+            <h2 className="text-lg font-bold text-slate-900 mb-4">Features</h2>
             {features.map((feat, idx) => (
               <div key={idx} className="flex gap-2 mb-2">
                 <input value={feat} onChange={(e) => updateFeature(idx, e.target.value)}
-                  className="flex-1 bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none"
+                  className="flex-1 bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none"
                   placeholder="e.g. Panoramic Sunroof" />
                 <button type="button" onClick={() => removeFeature(idx)}
                   className="px-3 py-2 bg-accent/20 text-accent-light rounded-lg hover:bg-accent/30">✕</button>
@@ -202,18 +202,18 @@ export default function AddCarPage() {
 
           {/* Description & Video */}
           <div className="bg-card rounded-xl border border-border p-6">
-            <h2 className="text-lg font-bold text-white mb-4">Description & Video</h2>
+            <h2 className="text-lg font-bold text-slate-900 mb-4">Description & Video</h2>
             <div className="space-y-4">
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Description</label>
+                <label className="block text-sm text-slate-500 mb-1">Description</label>
                 <textarea name="description" value={form.description} onChange={handleChange} rows={4}
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none"
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none"
                   placeholder="Full description of the vehicle..." />
               </div>
               <div>
-                <label className="block text-sm text-gray-400 mb-1">Video URL (optional)</label>
+                <label className="block text-sm text-slate-500 mb-1">Video URL (optional)</label>
                 <input name="video_url" value={form.video_url} onChange={handleChange}
-                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-white focus:border-accent outline-none"
+                  className="w-full bg-bg border border-border rounded-lg px-4 py-2 text-slate-900 focus:border-accent outline-none"
                   placeholder="https://example.com/walkaround.mp4" />
               </div>
             </div>
@@ -221,10 +221,10 @@ export default function AddCarPage() {
 
           {/* Submit */}
           <div className="flex gap-4">
-            <button type="submit" className="btn-accent px-8 py-3 rounded-xl text-white font-bold">
+            <button type="submit" className="text-white btn-accent px-8 py-3 rounded-xl text-white font-bold">
               Save Vehicle
             </button>
-            <Link href="/admin" className="px-8 py-3 rounded-xl border border-border bg-card hover:border-accent transition-colors text-white font-bold">
+            <Link href="/admin" className="px-8 py-3 rounded-xl border border-border bg-card hover:border-accent transition-colors text-slate-900 font-bold">
               Cancel
             </Link>
           </div>

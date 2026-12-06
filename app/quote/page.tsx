@@ -70,7 +70,7 @@ export default function QuotePage() {
   };
 
   const inputClass =
-    "w-full bg-bg border border-border rounded-lg px-4 py-3 text-white placeholder:text-gray-500 focus:outline-none focus:border-accent transition-colors";
+    "w-full bg-bg border border-border rounded-lg px-4 py-3 text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-accent transition-colors";
 
   return (
     <>
@@ -82,10 +82,10 @@ export default function QuotePage() {
           <span className="inline-block px-4 py-1.5 rounded-full bg-accent/15 text-accent-light text-sm font-semibold mb-6">
             📝 Free Quote
           </span>
-          <h1 className="text-4xl md:text-5xl font-black text-white mb-4">
+          <h1 className="text-4xl md:text-5xl font-black text-slate-900 mb-4">
             Get a <span className="text-gradient">Free Quote</span>
           </h1>
-          <p className="text-lg text-gray-300 max-w-2xl mx-auto">
+          <p className="text-lg text-slate-600 max-w-2xl mx-auto">
             Tell us what you&apos;re looking for and we&apos;ll send you a
             complete, itemized quote within 24 hours. No commitment, no hidden
             fees.
@@ -102,14 +102,14 @@ export default function QuotePage() {
             {/* FORM */}
             <div className="lg:col-span-2">
               <div className="bg-card rounded-2xl border border-border p-6 md:p-8">
-                <h2 className="text-2xl font-bold text-white mb-6">
+                <h2 className="text-2xl font-bold text-slate-900 mb-6">
                   Quote Request Form
                 </h2>
                 <form onSubmit={handleSubmit} className="space-y-5">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                     {/* Name */}
                     <div>
-                      <label className="block text-sm font-semibold text-gray-300 mb-2">
+                      <label className="block text-sm font-semibold text-slate-600 mb-2">
                         Name <span className="text-accent">*</span>
                       </label>
                       <input
@@ -126,7 +126,7 @@ export default function QuotePage() {
 
                     {/* WhatsApp / Phone */}
                     <div>
-                      <label className="block text-sm font-semibold text-gray-300 mb-2">
+                      <label className="block text-sm font-semibold text-slate-600 mb-2">
                         WhatsApp / Phone <span className="text-accent">*</span>
                       </label>
                       <input
@@ -143,7 +143,7 @@ export default function QuotePage() {
 
                     {/* Email */}
                     <div>
-                      <label className="block text-sm font-semibold text-gray-300 mb-2">
+                      <label className="block text-sm font-semibold text-slate-600 mb-2">
                         Email
                       </label>
                       <input
@@ -159,7 +159,7 @@ export default function QuotePage() {
 
                     {/* Country */}
                     <div>
-                      <label className="block text-sm font-semibold text-gray-300 mb-2">
+                      <label className="block text-sm font-semibold text-slate-600 mb-2">
                         Country <span className="text-accent">*</span>
                       </label>
                       <select
@@ -181,7 +181,7 @@ export default function QuotePage() {
 
                     {/* Vehicle Type */}
                     <div>
-                      <label className="block text-sm font-semibold text-gray-300 mb-2">
+                      <label className="block text-sm font-semibold text-slate-600 mb-2">
                         Vehicle Type <span className="text-accent">*</span>
                       </label>
                       <select
@@ -203,7 +203,7 @@ export default function QuotePage() {
 
                     {/* Budget Range */}
                     <div>
-                      <label className="block text-sm font-semibold text-gray-300 mb-2">
+                      <label className="block text-sm font-semibold text-slate-600 mb-2">
                         Budget Range <span className="text-accent">*</span>
                       </label>
                       <select
@@ -225,7 +225,7 @@ export default function QuotePage() {
 
                     {/* Preferred delivery port */}
                     <div className="md:col-span-2">
-                      <label className="block text-sm font-semibold text-gray-300 mb-2">
+                      <label className="block text-sm font-semibold text-slate-600 mb-2">
                         Preferred Delivery Port
                       </label>
                       <input
@@ -242,7 +242,7 @@ export default function QuotePage() {
 
                   {/* Specific requirements */}
                   <div>
-                    <label className="block text-sm font-semibold text-gray-300 mb-2">
+                    <label className="block text-sm font-semibold text-slate-600 mb-2">
                       Specific Requirements
                     </label>
                     <textarea
@@ -260,11 +260,11 @@ export default function QuotePage() {
                   <div>
                     <button
                       type="submit"
-                      className="w-full btn-accent px-6 py-4 rounded-xl text-white font-bold text-lg flex items-center justify-center gap-2"
+                      className="w-full text-white btn-accent px-6 py-4 rounded-xl text-white font-bold text-lg flex items-center justify-center gap-2"
                     >
                       💬 Send Quote Request
                     </button>
-                    <p className="text-xs text-gray-500 text-center mt-3">
+                    <p className="text-xs text-slate-400 text-center mt-3">
                       Opens WhatsApp with your details pre-filled — just hit
                       send.
                     </p>
@@ -273,7 +273,7 @@ export default function QuotePage() {
 
                 {/* Alternative note */}
                 <div className="mt-6 pt-6 border-t border-border text-center">
-                  <p className="text-sm text-gray-400 mb-3">
+                  <p className="text-sm text-slate-500 mb-3">
                     You can also message us directly on WhatsApp
                   </p>
                   <a
@@ -292,7 +292,7 @@ export default function QuotePage() {
             <div className="lg:col-span-1 space-y-6">
               {/* Why request a quote */}
               <div className="bg-card rounded-2xl border border-border p-6">
-                <h3 className="text-lg font-bold text-white mb-4">
+                <h3 className="text-lg font-bold text-slate-900 mb-4">
                   Why Request a Quote?
                 </h3>
                 <div className="space-y-4">
@@ -302,10 +302,10 @@ export default function QuotePage() {
                         {item.icon}
                       </div>
                       <div>
-                        <h4 className="font-semibold text-white text-sm">
+                        <h4 className="font-semibold text-slate-900 text-sm">
                           {item.title}
                         </h4>
-                        <p className="text-xs text-gray-400 mt-1 leading-relaxed">
+                        <p className="text-xs text-slate-500 mt-1 leading-relaxed">
                           {item.desc}
                         </p>
                       </div>
@@ -317,11 +317,11 @@ export default function QuotePage() {
               {/* Response time */}
               <div className="bg-gradient-to-br from-accent-dark/20 to-card rounded-2xl border border-accent/30 p-6 text-center">
                 <div className="text-4xl mb-2">⚡</div>
-                <h3 className="text-lg font-bold text-white mb-1">
+                <h3 className="text-lg font-bold text-slate-900 mb-1">
                   Response Time
                 </h3>
                 <p className="text-3xl font-black text-accent-light">24 hrs</p>
-                <p className="text-sm text-gray-400 mt-2">
+                <p className="text-sm text-slate-500 mt-2">
                   We reply to every quote request within 24 hours, often much
                   faster.
                 </p>
@@ -329,14 +329,14 @@ export default function QuotePage() {
 
               {/* What's included */}
               <div className="bg-card rounded-2xl border border-border p-6">
-                <h3 className="text-lg font-bold text-white mb-4">
+                <h3 className="text-lg font-bold text-slate-900 mb-4">
                   What&apos;s Included in the Quote?
                 </h3>
                 <ul className="space-y-3">
                   {QUOTE_INCLUDES.map((item, i) => (
                     <li
                       key={i}
-                      className="flex items-start gap-3 text-sm text-gray-300"
+                      className="flex items-start gap-3 text-sm text-slate-600"
                     >
                       <span className="text-accent-light mt-0.5 flex-shrink-0">
                         ✓
@@ -349,23 +349,23 @@ export default function QuotePage() {
 
               {/* Other contact */}
               <div className="bg-card rounded-2xl border border-border p-6">
-                <h3 className="text-lg font-bold text-white mb-4">
+                <h3 className="text-lg font-bold text-slate-900 mb-4">
                   Other Ways to Reach Us
                 </h3>
                 <ul className="space-y-3 text-sm">
-                  <li className="flex items-start gap-2 text-gray-400">
-                    <span className="text-green-500 flex-shrink-0">
+                  <li className="flex items-start gap-2 text-slate-500">
+                    <span className="text-green-600 flex-shrink-0">
                       WeChat:
                     </span>
-                    <span className="text-white">{CONFIG.wechat}</span>
+                    <span className="text-slate-900">{CONFIG.wechat}</span>
                   </li>
-                  <li className="flex items-start gap-2 text-gray-400">
+                  <li className="flex items-start gap-2 text-slate-500">
                     <span className="text-accent flex-shrink-0">Email:</span>
-                    <span className="text-white">{CONFIG.email}</span>
+                    <span className="text-slate-900">{CONFIG.email}</span>
                   </li>
-                  <li className="flex items-start gap-2 text-gray-400">
+                  <li className="flex items-start gap-2 text-slate-500">
                     <span className="text-gold flex-shrink-0">Ghana:</span>
-                    <span className="text-white">
+                    <span className="text-slate-900">
                       {CONFIG.ghanaOffice.phone}
                     </span>
                   </li>

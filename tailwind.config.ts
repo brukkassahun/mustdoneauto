@@ -8,9 +8,9 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: '#0a0a0a',
-        card: '#141414',
-        border: '#262626',
+        bg: '#f8fafc',
+        card: '#ffffff',
+        border: '#e2e8f0',
         accent: {
           DEFAULT: '#DC2626',
           light: '#EF4444',
@@ -33,7 +33,7 @@ const config: Config = {
       keyframes: {
         fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
         slideUp: { '0%': { opacity: '0', transform: 'translateY(20px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
-        pulseGlow: { '0%,100%': { boxShadow: '0 0 20px rgba(220,38,38,0.3)' }, '50%': { boxShadow: '0 0 40px rgba(220,38,38,0.6)' } },
+        pulseGlow: { '0%,100%': { boxShadow: '0 0 20px rgba(220,38,38,0.15)' }, '50%': { boxShadow: '0 0 40px rgba(220,38,38,0.3)' } },
       },
     },
   },

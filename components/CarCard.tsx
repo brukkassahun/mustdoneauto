@@ -45,8 +45,8 @@ export default function CarCard({ car }: CarCardProps) {
 
       {/* Info */}
       <div className="p-4">
-        <h3 className="font-bold text-white text-lg">{car.year} {car.make} {car.model}</h3>
-        <div className="flex items-center gap-3 mt-2 text-sm text-gray-400">
+        <h3 className="font-bold text-slate-900 text-lg">{car.year} {car.make} {car.model}</h3>
+        <div className="flex items-center gap-3 mt-2 text-sm text-slate-500">
           <span>{car.mileage.toLocaleString()} km</span>
           <span>•</span>
           <span>{car.transmission}</span>
@@ -56,9 +56,9 @@ export default function CarCard({ car }: CarCardProps) {
 
         <div className="flex items-end justify-between mt-4">
           <div>
-            <span className="text-xs text-gray-500">Price</span>
+            <span className="text-xs text-slate-400">Price</span>
             <div className="text-2xl font-bold text-accent-light">
-              ${car.price.toLocaleString()} <span className="text-sm text-gray-400">USD</span>
+              ${car.price.toLocaleString()} <span className="text-sm text-slate-500">USD</span>
             </div>
           </div>
           <span className="text-accent-light text-sm font-semibold">View Details →</span>

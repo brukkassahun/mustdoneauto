@@ -46,19 +46,19 @@ export default function HomePage() {
             <span className="inline-block px-4 py-1.5 rounded-full bg-accent/15 text-accent-light text-sm font-semibold mb-6 animate-fade-in">
               🚗 China → Africa Car Export
             </span>
-            <h1 className="text-4xl md:text-6xl font-black text-white leading-tight mb-6 animate-slide-up">
+            <h1 className="text-4xl md:text-6xl font-black text-slate-900 leading-tight mb-6 animate-slide-up">
               Source Quality Cars <br />
               <span className="text-gradient">Direct from China</span>
             </h1>
-            <p className="text-lg text-gray-300 mb-8 max-w-xl">
+            <p className="text-lg text-slate-600 mb-8 max-w-xl">
               We handle everything: sourcing, inspection, documentation, and shipping.
               Track your container in real-time. Factory-direct pricing for the African market.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Link href="/inventory" className="btn-accent px-8 py-4 rounded-xl text-white font-bold text-lg">
+              <Link href="/inventory" className="text-white btn-accent px-8 py-4 rounded-xl text-white font-bold text-lg">
                 Browse Inventory →
               </Link>
-              <Link href="/quote" className="px-8 py-4 rounded-xl border border-border bg-card hover:border-accent transition-colors text-white font-bold text-lg">
+              <Link href="/quote" className="px-8 py-4 rounded-xl border border-border bg-card hover:border-accent transition-colors text-slate-900 font-bold text-lg">
                 Get a Quote
               </Link>
             </div>
@@ -68,7 +68,7 @@ export default function HomePage() {
               {STATS.map((stat) => (
                 <div key={stat.label}>
                   <div className="text-3xl font-black text-accent-light">{stat.value}</div>
-                  <div className="text-sm text-gray-400">{stat.label}</div>
+                  <div className="text-sm text-slate-500">{stat.label}</div>
                 </div>
               ))}
             </div>
@@ -92,8 +92,8 @@ export default function HomePage() {
                 <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-accent/20 to-accent-dark/20 flex items-center justify-center text-3xl mb-4">
                   {item.icon}
                 </div>
-                <h3 className="font-bold text-white text-lg mb-2">{item.title}</h3>
-                <p className="text-gray-400 text-sm leading-relaxed">{item.desc}</p>
+                <h3 className="font-bold text-slate-900 text-lg mb-2">{item.title}</h3>
+                <p className="text-slate-500 text-sm leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -112,7 +112,7 @@ export default function HomePage() {
           />
           <ProcessTimeline />
           <div className="text-center mt-10">
-            <Link href="/process" className="btn-accent px-8 py-3 rounded-xl text-white font-bold inline-block">
+            <Link href="/process" className="text-white btn-accent px-8 py-3 rounded-xl text-white font-bold inline-block">
               See Full Process with Video →
             </Link>
           </div>
@@ -149,14 +149,14 @@ export default function HomePage() {
                   </div>
                   <div className="flex-1">
                     <div className="flex items-center gap-2 mb-1">
-                      <span className="font-bold text-white">{order.id}</span>
-                      <span className={`px-2 py-0.5 rounded-full text-xs text-white ${statusColor[order.status]}`}>
+                      <span className="font-bold text-slate-900">{order.id}</span>
+                      <span className={`px-2 py-0.5 rounded-full text-xs text-slate-900 ${statusColor[order.status]}`}>
                         {order.status.replace("_", " ")}
                       </span>
                     </div>
-                    <p className="text-sm text-gray-400">{order.client_name}</p>
+                    <p className="text-sm text-slate-500">{order.client_name}</p>
                     {order.container_number && (
-                      <p className="text-xs text-gray-500 mt-1">Container: {order.container_number}</p>
+                      <p className="text-xs text-slate-400 mt-1">Container: {order.container_number}</p>
                     )}
                   </div>
                   <Link href="/track" className="text-accent-light text-sm font-semibold whitespace-nowrap">
@@ -185,7 +185,7 @@ export default function HomePage() {
             ))}
           </div>
           <div className="text-center mt-10">
-            <Link href="/inventory" className="btn-accent px-8 py-3 rounded-xl text-white font-bold inline-block">
+            <Link href="/inventory" className="text-white btn-accent px-8 py-3 rounded-xl text-white font-bold inline-block">
               View Full Inventory →
             </Link>
           </div>
@@ -199,12 +199,12 @@ export default function HomePage() {
         <div className="container-max">
           <div className="bg-gradient-to-r from-card to-card/50 rounded-2xl border border-border p-8 md:p-12 flex flex-col md:flex-row items-center gap-8">
             <div className="flex-1">
-              <h2 className="text-3xl font-bold text-white mb-4">Track Your Container</h2>
-              <p className="text-gray-400 mb-6">
+              <h2 className="text-3xl font-bold text-slate-900 mb-4">Track Your Container</h2>
+              <p className="text-slate-500 mb-6">
                 Enter your container or order number to see real-time tracking.
                 Know exactly where your vehicle is at every step.
               </p>
-              <Link href="/track" className="btn-accent px-8 py-3 rounded-xl text-white font-bold inline-block">
+              <Link href="/track" className="text-white btn-accent px-8 py-3 rounded-xl text-white font-bold inline-block">
                 Track Now →
               </Link>
             </div>
@@ -216,10 +216,10 @@ export default function HomePage() {
       {/* ============================================ */}
       {/* CTA SECTION */}
       {/* ============================================ */}
-      <section className="section-pad bg-gradient-to-br from-accent-dark/20 via-bg to-bg">
+      <section className="section-pad bg-gradient-to-br from-red-50 via-bg to-bg">
         <div className="container-max text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Source Your Next Vehicle?</h2>
-          <p className="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Ready to Source Your Next Vehicle?</h2>
+          <p className="text-slate-500 text-lg mb-8 max-w-2xl mx-auto">
             Get a free quote today. Tell us what you need and we will find it, inspect it, and ship it.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
@@ -227,11 +227,11 @@ export default function HomePage() {
               href={`https://wa.me/${CONFIG.whatsappRaw}?text=Hi%20MustDone%20Auto,%20I%20would%20like%20a%20quote%20for%20a%20vehicle`}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-accent px-8 py-4 rounded-xl text-white font-bold text-lg"
+              className="text-white btn-accent px-8 py-4 rounded-xl text-white font-bold text-lg"
             >
               💬 WhatsApp Us
             </a>
-            <Link href="/quote" className="px-8 py-4 rounded-xl border border-border bg-card hover:border-accent transition-colors text-white font-bold text-lg">
+            <Link href="/quote" className="px-8 py-4 rounded-xl border border-border bg-card hover:border-accent transition-colors text-slate-900 font-bold text-lg">
               📝 Request Quote
             </Link>
           </div>
